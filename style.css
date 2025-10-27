@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #f8f9fb;
+  padding: 15px 50px;
+  font-weight: bold;
+  color: #333;
+  font-size: 20px;
+}
+
+.hero {
+   background: url("headerbg.png") center/cover no-repeat;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 60px;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.simple {
+  text-align: center;
+  padding: 60px 100px;
+  color: #444;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 60px 0;
+  background: #f8f9fb;
+}
+
+.features .feature {
+  width: 25%;
+}
+
+.features i {
+  font-size: 40px;
+  color: #00aaff;
+  margin-bottom: 15px;
+}
+
+.portfolio {
+  text-align: center;
+  padding: 60px 50px;
+}
+
+.portfolio .images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.portfolio img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.contact{
+  background: #1c2a39;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+
+}
+.contact{
+     background: url("contactbg.png") center/cover no-repeat;
+      filter: brightness(50%);
+     
+}
+
+.contact input, .contact textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 3px;
+}
+
+.contact button {
+  background: #00aaff;
+  border: none;
+  padding: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.subscribe {
+  text-align: left;
+  font-size: 14px;
+}
+
+footer {
+  background: #f8f9fb;
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1100px;
+
+}
+
+.social {
+  margin-top: 10px;
+}
+
+.social i {
+  margin: 0 5px;
+  color: #00aaff;
+  cursor: pointer;
+}
